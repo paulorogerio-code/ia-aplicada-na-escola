@@ -1,13 +1,5 @@
-# Avaliar Resposta Ia
+# Avaliar uma resposta de IA
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Pegue uma resposta gerada por IA e não pergunte apenas se ela “parece certa”. Confira fonte, data, número e se ela respondeu mesmo o que foi perguntado.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Marque cada trecho como confirmado, duvidoso ou errado. Se não der para confirmar, escreva isso. Fingir certeza é pior do que admitir dúvida.
