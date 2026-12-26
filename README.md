@@ -1,20 +1,7 @@
 # IA aplicada na escola
 
-Projetos curtos, responsáveis e em português para entender IA sem mágica.
+Eu não quero que o aluno apenas peça uma resposta para a IA e copie. Quero que ele saiba perguntar, conferir, perceber erro e explicar por que aceitou ou descartou aquela resposta.
 
-## Para quem é
-Alunos do ensino médio técnico em Desenvolvimento de Sistemas e professores que querem material em português.
+Aqui vou reunir atividades curtas sobre classificação de textos, chatbot baseado em regras e avaliação de respostas geradas por IA.
 
-## Como usar em aula
-1. Comece pelo conceito em linguagem simples.
-2. Mostre um exemplo pequeno funcionando.
-3. Peça uma alteração guiada.
-4. Feche com desafio e explicação do aluno.
-
-## Trilhas iniciais
-- `classificador-texto/`
-- `avaliar-resposta-ia/`
-- `chatbot-regras/`
-
-## Critério de qualidade
-Código testado, README claro, sem dados pessoais de alunos e sem promessas exageradas.
+O `detetive-ia` é um jogo em Python: o aluno classifica mensagens suspeitas e compara suas decisões com as da IA do jogo. Ela erra de propósito em um caso, porque esse erro rende uma boa conversa sobre viés, contexto e falsa sensação de certeza.
