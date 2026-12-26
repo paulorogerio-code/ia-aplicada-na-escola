@@ -1,13 +1,5 @@
-# Classificador Texto
+# Classificador de texto
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Classificar texto parece mágica quando a resposta vem pronta. Aqui a ideia é olhar os exemplos, perceber padrões e também os casos em que o classificador erra.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Pergunta para discutir: uma mensagem urgente é sempre golpe? E uma mensagem educada pode ser golpe mesmo assim?
