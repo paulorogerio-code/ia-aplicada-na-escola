@@ -1,13 +1,5 @@
-# Chatbot Regras
+# Chatbot baseado em regras
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Nem todo chatbot precisa de IA generativa. Um conjunto de regras bem pensado já responde perguntas frequentes e, principalmente, deixa claro onde ele falha.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Monte respostas para horário, matrícula e documentos. Depois teste perguntas fora do roteiro e decida o que o chatbot deve dizer quando não sabe.
